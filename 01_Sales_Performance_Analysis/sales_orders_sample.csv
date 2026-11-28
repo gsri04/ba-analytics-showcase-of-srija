@@ -1,0 +1,201 @@
+Order_ID,Order_Date,Region,Sales_Channel,Product,Category,Quantity,Unit_Price_INR,Discount_Rate,Order_Status,Net_Revenue_INR,Estimated_Profit_INR
+ORD0001,2026-03-23,Bengaluru,Mobile App,Smartphone,Electronics,1,22000,0.05,Completed,20900.0,4400.0
+ORD0002,2026-04-05,Hyderabad,Website,Smartphone,Electronics,1,22000,0.15,Returned,0,0
+ORD0003,2026-01-12,Hyderabad,Mobile App,Office Chair,Furniture,2,8500,0.15,Cancelled,0,0
+ORD0004,2026-04-02,Chennai,Website,Keyboard,Accessories,2,1800,0.1,Cancelled,0,0
+ORD0005,2026-04-08,Bengaluru,Mobile App,Headphones,Accessories,4,2500,0.05,Completed,9500.0,3900.0
+ORD0006,2026-04-08,Hyderabad,Marketplace,Monitor,Electronics,1,14000,0,Returned,0,0
+ORD0007,2026-04-19,Mumbai,Website,Monitor,Electronics,3,14000,0,Returned,0,0
+ORD0008,2026-04-29,Mumbai,Marketplace,Keyboard,Accessories,1,1800,0.15,Completed,1530.0,580.0
+ORD0009,2026-03-15,Chennai,Website,Office Chair,Furniture,1,8500,0,Completed,8500,2800
+ORD0010,2026-04-20,Pune,Marketplace,Office Chair,Furniture,1,8500,0.1,Completed,7650.0,1950.0
+ORD0011,2026-01-21,Hyderabad,Mobile App,Monitor,Electronics,3,14000,0,Completed,42000,12600
+ORD0012,2026-03-10,Chennai,Mobile App,Office Chair,Furniture,2,8500,0.1,Returned,0,0
+ORD0013,2026-03-29,Chennai,Retail,Monitor,Electronics,1,14000,0,Completed,14000,4200
+ORD0014,2026-02-04,Bengaluru,Retail,Smartphone,Electronics,2,22000,0.15,Completed,37400.0,4400.0
+ORD0015,2026-02-20,Bengaluru,Marketplace,Mouse,Accessories,2,900,0.05,Completed,1710.0,870.0
+ORD0016,2026-04-06,Bengaluru,Retail,Keyboard,Accessories,4,1800,0.05,Completed,6840.0,3040.0
+ORD0017,2026-01-12,Pune,Website,Laptop,Electronics,1,65000,0,Completed,65000,13000
+ORD0018,2026-02-19,Mumbai,Website,Keyboard,Accessories,4,1800,0.15,Completed,6120.0,2320.0
+ORD0019,2026-03-29,Chennai,Retail,Smartphone,Electronics,3,22000,0.05,Completed,62700.0,13200.0
+ORD0020,2026-01-21,Bengaluru,Website,Mouse,Accessories,1,900,0.05,Cancelled,0,0
+ORD0021,2026-04-22,Bengaluru,Website,Desk,Furniture,2,12000,0,Completed,24000,7600
+ORD0022,2026-03-18,Chennai,Marketplace,Monitor,Electronics,4,14000,0,Completed,56000,16800
+ORD0023,2026-01-31,Hyderabad,Retail,Laptop,Electronics,2,65000,0.15,Completed,110500.0,6500.0
+ORD0024,2026-04-15,Mumbai,Mobile App,Smartphone,Electronics,2,22000,0,Returned,0,0
+ORD0025,2026-02-03,Chennai,Retail,Keyboard,Accessories,2,1800,0.15,Completed,3060.0,1160.0
+ORD0026,2026-03-27,Hyderabad,Mobile App,Monitor,Electronics,4,14000,0.15,Returned,0,0
+ORD0027,2026-01-29,Mumbai,Mobile App,Smartphone,Electronics,3,22000,0,Cancelled,0,0
+ORD0028,2026-03-17,Bengaluru,Website,Office Chair,Furniture,1,8500,0,Completed,8500,2800
+ORD0029,2026-04-26,Bengaluru,Marketplace,Laptop,Electronics,3,65000,0,Cancelled,0,0
+ORD0030,2026-03-27,Mumbai,Retail,Mouse,Accessories,2,900,0.15,Completed,1530.0,690.0
+ORD0031,2026-02-01,Hyderabad,Retail,Mouse,Accessories,4,900,0,Completed,3600,1920
+ORD0032,2026-02-15,Hyderabad,Website,Keyboard,Accessories,4,1800,0.1,Completed,6480.0,2680.0
+ORD0033,2026-02-21,Bengaluru,Retail,Monitor,Electronics,1,14000,0,Completed,14000,4200
+ORD0034,2026-01-18,Bengaluru,Website,Keyboard,Accessories,2,1800,0.05,Returned,0,0
+ORD0035,2026-02-26,Hyderabad,Mobile App,Smartphone,Electronics,1,22000,0.15,Completed,18700.0,2200.0
+ORD0036,2026-01-22,Pune,Website,Keyboard,Accessories,4,1800,0.1,Completed,6480.0,2680.0
+ORD0037,2026-01-22,Pune,Marketplace,Keyboard,Accessories,1,1800,0.1,Completed,1620.0,670.0
+ORD0038,2026-02-24,Bengaluru,Website,Mouse,Accessories,2,900,0,Completed,1800,960
+ORD0039,2026-03-16,Mumbai,Retail,Laptop,Electronics,3,65000,0,Completed,195000,39000
+ORD0040,2026-03-06,Bengaluru,Website,Headphones,Accessories,1,2500,0.15,Completed,2125.0,725.0
+ORD0041,2026-03-18,Mumbai,Mobile App,Smartphone,Electronics,2,22000,0.1,Completed,39600.0,6600.0
+ORD0042,2026-03-16,Mumbai,Marketplace,Laptop,Electronics,1,65000,0.1,Cancelled,0,0
+ORD0043,2026-04-30,Chennai,Retail,Desk,Furniture,2,12000,0.05,Completed,22800.0,6400.0
+ORD0044,2026-01-17,Hyderabad,Retail,Desk,Furniture,4,12000,0.05,Completed,45600.0,12800.0
+ORD0045,2026-03-21,Mumbai,Marketplace,Smartphone,Electronics,1,22000,0.15,Completed,18700.0,2200.0
+ORD0046,2026-01-17,Chennai,Mobile App,Monitor,Electronics,1,14000,0,Completed,14000,4200
+ORD0047,2026-02-26,Hyderabad,Mobile App,Desk,Furniture,1,12000,0.15,Completed,10200.0,2000.0
+ORD0048,2026-02-03,Chennai,Marketplace,Smartphone,Electronics,1,22000,0.15,Completed,18700.0,2200.0
+ORD0049,2026-03-19,Mumbai,Retail,Office Chair,Furniture,3,8500,0,Completed,25500,8400
+ORD0050,2026-02-02,Hyderabad,Website,Laptop,Electronics,1,65000,0.1,Completed,58500.0,6500.0
+ORD0051,2026-02-12,Mumbai,Retail,Headphones,Accessories,3,2500,0,Returned,0,0
+ORD0052,2026-03-13,Mumbai,Website,Laptop,Electronics,1,65000,0,Completed,65000,13000
+ORD0053,2026-04-17,Hyderabad,Marketplace,Monitor,Electronics,2,14000,0.1,Completed,25200.0,5600.0
+ORD0054,2026-02-16,Hyderabad,Marketplace,Laptop,Electronics,3,65000,0,Completed,195000,39000
+ORD0055,2026-04-10,Bengaluru,Retail,Keyboard,Accessories,2,1800,0,Completed,3600,1700
+ORD0056,2026-01-04,Chennai,Mobile App,Headphones,Accessories,3,2500,0.1,Completed,6750.0,2550.0
+ORD0057,2026-04-11,Bengaluru,Mobile App,Smartphone,Electronics,4,22000,0,Returned,0,0
+ORD0058,2026-04-15,Bengaluru,Website,Mouse,Accessories,3,900,0.05,Completed,2565.0,1305.0
+ORD0059,2026-03-26,Hyderabad,Marketplace,Office Chair,Furniture,4,8500,0.05,Completed,32300.0,9500.0
+ORD0060,2026-02-14,Chennai,Mobile App,Keyboard,Accessories,3,1800,0,Completed,5400,2550
+ORD0061,2026-03-16,Pune,Marketplace,Desk,Furniture,1,12000,0,Cancelled,0,0
+ORD0062,2026-04-04,Hyderabad,Retail,Monitor,Electronics,4,14000,0.15,Cancelled,0,0
+ORD0063,2026-04-26,Hyderabad,Mobile App,Office Chair,Furniture,3,8500,0,Returned,0,0
+ORD0064,2026-02-16,Chennai,Website,Keyboard,Accessories,1,1800,0.05,Cancelled,0,0
+ORD0065,2026-04-03,Pune,Marketplace,Desk,Furniture,3,12000,0.1,Completed,32400.0,7800.0
+ORD0066,2026-03-12,Bengaluru,Marketplace,Headphones,Accessories,2,2500,0.1,Returned,0,0
+ORD0067,2026-02-21,Pune,Marketplace,Laptop,Electronics,3,65000,0.05,Completed,185250.0,29250.0
+ORD0068,2026-03-01,Pune,Mobile App,Mouse,Accessories,4,900,0,Cancelled,0,0
+ORD0069,2026-03-26,Chennai,Website,Smartphone,Electronics,3,22000,0.15,Cancelled,0,0
+ORD0070,2026-04-15,Bengaluru,Website,Office Chair,Furniture,3,8500,0,Completed,25500,8400
+ORD0071,2026-01-06,Pune,Retail,Office Chair,Furniture,4,8500,0.15,Completed,28900.0,6100.0
+ORD0072,2026-04-24,Bengaluru,Mobile App,Office Chair,Furniture,4,8500,0.1,Returned,0,0
+ORD0073,2026-03-25,Bengaluru,Retail,Laptop,Electronics,1,65000,0.1,Completed,58500.0,6500.0
+ORD0074,2026-01-07,Pune,Marketplace,Office Chair,Furniture,1,8500,0.1,Completed,7650.0,1950.0
+ORD0075,2026-04-07,Bengaluru,Retail,Mouse,Accessories,4,900,0.15,Returned,0,0
+ORD0076,2026-02-27,Pune,Mobile App,Desk,Furniture,2,12000,0.05,Cancelled,0,0
+ORD0077,2026-02-05,Chennai,Marketplace,Mouse,Accessories,1,900,0.05,Completed,855.0,435.0
+ORD0078,2026-02-10,Pune,Mobile App,Smartphone,Electronics,2,22000,0,Completed,44000,11000
+ORD0079,2026-04-01,Chennai,Retail,Office Chair,Furniture,1,8500,0.1,Returned,0,0
+ORD0080,2026-02-23,Mumbai,Website,Laptop,Electronics,2,65000,0.1,Returned,0,0
+ORD0081,2026-04-20,Chennai,Retail,Keyboard,Accessories,4,1800,0,Completed,7200,3400
+ORD0082,2026-04-20,Chennai,Retail,Keyboard,Accessories,2,1800,0.1,Completed,3240.0,1340.0
+ORD0083,2026-03-04,Bengaluru,Retail,Laptop,Electronics,4,65000,0.05,Returned,0,0
+ORD0084,2026-04-28,Mumbai,Website,Headphones,Accessories,1,2500,0.1,Cancelled,0,0
+ORD0085,2026-01-11,Hyderabad,Marketplace,Keyboard,Accessories,2,1800,0.1,Completed,3240.0,1340.0
+ORD0086,2026-02-18,Chennai,Retail,Monitor,Electronics,2,14000,0.1,Completed,25200.0,5600.0
+ORD0087,2026-02-05,Hyderabad,Website,Keyboard,Accessories,3,1800,0,Returned,0,0
+ORD0088,2026-02-14,Bengaluru,Mobile App,Office Chair,Furniture,1,8500,0,Completed,8500,2800
+ORD0089,2026-04-18,Pune,Website,Laptop,Electronics,2,65000,0,Completed,130000,26000
+ORD0090,2026-03-14,Bengaluru,Website,Office Chair,Furniture,4,8500,0.05,Completed,32300.0,9500.0
+ORD0091,2026-04-10,Hyderabad,Marketplace,Headphones,Accessories,3,2500,0,Cancelled,0,0
+ORD0092,2026-03-15,Mumbai,Mobile App,Keyboard,Accessories,4,1800,0,Completed,7200,3400
+ORD0093,2026-01-14,Chennai,Retail,Desk,Furniture,1,12000,0.15,Completed,10200.0,2000.0
+ORD0094,2026-03-26,Hyderabad,Retail,Monitor,Electronics,1,14000,0.15,Completed,11900.0,2100.0
+ORD0095,2026-04-16,Pune,Mobile App,Mouse,Accessories,1,900,0.1,Completed,810.0,390.0
+ORD0096,2026-02-25,Pune,Retail,Headphones,Accessories,3,2500,0.15,Cancelled,0,0
+ORD0097,2026-02-25,Chennai,Retail,Desk,Furniture,3,12000,0,Completed,36000,11400
+ORD0098,2026-02-01,Pune,Marketplace,Mouse,Accessories,4,900,0.05,Completed,3420.0,1740.0
+ORD0099,2026-01-24,Chennai,Marketplace,Mouse,Accessories,2,900,0.05,Completed,1710.0,870.0
+ORD0100,2026-04-23,Hyderabad,Mobile App,Desk,Furniture,1,12000,0.15,Completed,10200.0,2000.0
+ORD0101,2026-04-03,Pune,Retail,Keyboard,Accessories,4,1800,0.15,Completed,6120.0,2320.0
+ORD0102,2026-02-27,Pune,Mobile App,Laptop,Electronics,1,65000,0.05,Completed,61750.0,9750.0
+ORD0103,2026-02-09,Chennai,Retail,Monitor,Electronics,4,14000,0.15,Cancelled,0,0
+ORD0104,2026-04-06,Chennai,Marketplace,Monitor,Electronics,3,14000,0.1,Completed,37800.0,8400.0
+ORD0105,2026-01-30,Mumbai,Mobile App,Smartphone,Electronics,2,22000,0.05,Completed,41800.0,8800.0
+ORD0106,2026-01-25,Mumbai,Marketplace,Office Chair,Furniture,4,8500,0.05,Cancelled,0,0
+ORD0107,2026-01-13,Bengaluru,Marketplace,Office Chair,Furniture,3,8500,0,Completed,25500,8400
+ORD0108,2026-01-02,Mumbai,Marketplace,Headphones,Accessories,3,2500,0,Completed,7500,3300
+ORD0109,2026-03-31,Mumbai,Marketplace,Headphones,Accessories,4,2500,0,Completed,10000,4400
+ORD0110,2026-03-02,Hyderabad,Marketplace,Mouse,Accessories,4,900,0.05,Completed,3420.0,1740.0
+ORD0111,2026-04-21,Pune,Website,Mouse,Accessories,1,900,0,Returned,0,0
+ORD0112,2026-03-15,Chennai,Website,Laptop,Electronics,2,65000,0,Cancelled,0,0
+ORD0113,2026-02-01,Mumbai,Mobile App,Smartphone,Electronics,4,22000,0.15,Cancelled,0,0
+ORD0114,2026-04-10,Mumbai,Retail,Keyboard,Accessories,4,1800,0.1,Completed,6480.0,2680.0
+ORD0115,2026-02-09,Chennai,Website,Laptop,Electronics,1,65000,0,Completed,65000,13000
+ORD0116,2026-01-21,Bengaluru,Website,Office Chair,Furniture,2,8500,0.15,Completed,14450.0,3050.0
+ORD0117,2026-02-22,Bengaluru,Marketplace,Mouse,Accessories,4,900,0.05,Completed,3420.0,1740.0
+ORD0118,2026-04-01,Chennai,Mobile App,Desk,Furniture,4,12000,0,Completed,48000,15200
+ORD0119,2026-02-24,Bengaluru,Website,Smartphone,Electronics,2,22000,0,Completed,44000,11000
+ORD0120,2026-01-08,Chennai,Retail,Headphones,Accessories,3,2500,0.15,Cancelled,0,0
+ORD0121,2026-01-16,Mumbai,Retail,Mouse,Accessories,3,900,0.1,Completed,2430.0,1170.0
+ORD0122,2026-02-26,Mumbai,Marketplace,Smartphone,Electronics,1,22000,0.1,Completed,19800.0,3300.0
+ORD0123,2026-01-04,Hyderabad,Marketplace,Smartphone,Electronics,2,22000,0.15,Cancelled,0,0
+ORD0124,2026-03-15,Pune,Marketplace,Laptop,Electronics,2,65000,0.1,Cancelled,0,0
+ORD0125,2026-01-24,Chennai,Retail,Keyboard,Accessories,4,1800,0,Returned,0,0
+ORD0126,2026-02-12,Pune,Retail,Monitor,Electronics,1,14000,0,Completed,14000,4200
+ORD0127,2026-02-06,Chennai,Marketplace,Keyboard,Accessories,1,1800,0.1,Completed,1620.0,670.0
+ORD0128,2026-02-11,Mumbai,Retail,Smartphone,Electronics,4,22000,0.15,Completed,74800.0,8800.0
+ORD0129,2026-02-22,Mumbai,Retail,Laptop,Electronics,2,65000,0.15,Completed,110500.0,6500.0
+ORD0130,2026-03-22,Mumbai,Mobile App,Mouse,Accessories,1,900,0,Completed,900,480
+ORD0131,2026-04-29,Hyderabad,Mobile App,Desk,Furniture,4,12000,0.1,Completed,43200.0,10400.0
+ORD0132,2026-04-01,Mumbai,Retail,Headphones,Accessories,3,2500,0.15,Completed,6375.0,2175.0
+ORD0133,2026-01-12,Bengaluru,Retail,Office Chair,Furniture,1,8500,0.1,Completed,7650.0,1950.0
+ORD0134,2026-04-30,Pune,Mobile App,Desk,Furniture,3,12000,0.1,Returned,0,0
+ORD0135,2026-02-28,Mumbai,Mobile App,Headphones,Accessories,4,2500,0,Cancelled,0,0
+ORD0136,2026-04-21,Mumbai,Marketplace,Smartphone,Electronics,3,22000,0.1,Completed,59400.0,9900.0
+ORD0137,2026-04-16,Mumbai,Retail,Laptop,Electronics,3,65000,0.05,Cancelled,0,0
+ORD0138,2026-04-21,Chennai,Marketplace,Headphones,Accessories,4,2500,0.15,Returned,0,0
+ORD0139,2026-03-12,Bengaluru,Retail,Keyboard,Accessories,4,1800,0.05,Completed,6840.0,3040.0
+ORD0140,2026-01-30,Pune,Retail,Keyboard,Accessories,1,1800,0.05,Returned,0,0
+ORD0141,2026-03-26,Mumbai,Marketplace,Headphones,Accessories,4,2500,0,Completed,10000,4400
+ORD0142,2026-04-22,Pune,Website,Smartphone,Electronics,4,22000,0,Cancelled,0,0
+ORD0143,2026-04-03,Pune,Marketplace,Headphones,Accessories,4,2500,0,Completed,10000,4400
+ORD0144,2026-02-13,Pune,Marketplace,Keyboard,Accessories,1,1800,0.05,Cancelled,0,0
+ORD0145,2026-03-22,Bengaluru,Marketplace,Mouse,Accessories,1,900,0.15,Completed,765.0,345.0
+ORD0146,2026-01-30,Pune,Mobile App,Smartphone,Electronics,4,22000,0,Completed,88000,22000
+ORD0147,2026-03-30,Hyderabad,Marketplace,Desk,Furniture,1,12000,0,Completed,12000,3800
+ORD0148,2026-02-15,Mumbai,Retail,Monitor,Electronics,4,14000,0,Completed,56000,16800
+ORD0149,2026-03-14,Mumbai,Retail,Headphones,Accessories,2,2500,0,Completed,5000,2200
+ORD0150,2026-03-21,Bengaluru,Retail,Office Chair,Furniture,4,8500,0.15,Completed,28900.0,6100.0
+ORD0151,2026-03-23,Pune,Marketplace,Desk,Furniture,4,12000,0.05,Completed,45600.0,12800.0
+ORD0152,2026-03-28,Mumbai,Marketplace,Headphones,Accessories,1,2500,0.1,Completed,2250.0,850.0
+ORD0153,2026-03-23,Bengaluru,Retail,Keyboard,Accessories,3,1800,0.1,Completed,4860.0,2010.0
+ORD0154,2026-04-20,Mumbai,Marketplace,Mouse,Accessories,1,900,0,Returned,0,0
+ORD0155,2026-03-15,Chennai,Website,Desk,Furniture,3,12000,0,Returned,0,0
+ORD0156,2026-03-14,Mumbai,Marketplace,Laptop,Electronics,4,65000,0.05,Completed,247000.0,39000.0
+ORD0157,2026-01-29,Hyderabad,Marketplace,Office Chair,Furniture,3,8500,0,Completed,25500,8400
+ORD0158,2026-04-11,Bengaluru,Website,Mouse,Accessories,1,900,0.15,Completed,765.0,345.0
+ORD0159,2026-04-27,Bengaluru,Mobile App,Desk,Furniture,3,12000,0.1,Completed,32400.0,7800.0
+ORD0160,2026-04-11,Pune,Marketplace,Monitor,Electronics,3,14000,0,Completed,42000,12600
+ORD0161,2026-04-06,Bengaluru,Mobile App,Monitor,Electronics,1,14000,0.1,Completed,12600.0,2800.0
+ORD0162,2026-04-21,Hyderabad,Marketplace,Keyboard,Accessories,3,1800,0,Returned,0,0
+ORD0163,2026-03-10,Mumbai,Retail,Smartphone,Electronics,4,22000,0.05,Completed,83600.0,17600.0
+ORD0164,2026-04-16,Hyderabad,Marketplace,Monitor,Electronics,1,14000,0,Returned,0,0
+ORD0165,2026-04-28,Pune,Website,Office Chair,Furniture,1,8500,0.1,Completed,7650.0,1950.0
+ORD0166,2026-01-18,Hyderabad,Website,Laptop,Electronics,1,65000,0.05,Returned,0,0
+ORD0167,2026-01-31,Mumbai,Retail,Headphones,Accessories,4,2500,0.1,Completed,9000.0,3400.0
+ORD0168,2026-03-17,Mumbai,Retail,Headphones,Accessories,4,2500,0,Returned,0,0
+ORD0169,2026-02-05,Pune,Mobile App,Laptop,Electronics,3,65000,0,Returned,0,0
+ORD0170,2026-04-20,Chennai,Website,Monitor,Electronics,1,14000,0.05,Cancelled,0,0
+ORD0171,2026-02-20,Hyderabad,Mobile App,Desk,Furniture,2,12000,0,Returned,0,0
+ORD0172,2026-03-24,Bengaluru,Mobile App,Laptop,Electronics,1,65000,0.05,Completed,61750.0,9750.0
+ORD0173,2026-01-09,Bengaluru,Website,Office Chair,Furniture,2,8500,0,Completed,17000,5600
+ORD0174,2026-02-05,Bengaluru,Website,Headphones,Accessories,2,2500,0.15,Completed,4250.0,1450.0
+ORD0175,2026-03-26,Bengaluru,Marketplace,Laptop,Electronics,2,65000,0,Completed,130000,26000
+ORD0176,2026-01-03,Pune,Website,Headphones,Accessories,3,2500,0,Completed,7500,3300
+ORD0177,2026-04-06,Mumbai,Website,Smartphone,Electronics,4,22000,0.1,Completed,79200.0,13200.0
+ORD0178,2026-02-27,Pune,Website,Office Chair,Furniture,1,8500,0.15,Completed,7225.0,1525.0
+ORD0179,2026-01-08,Pune,Retail,Mouse,Accessories,4,900,0.1,Completed,3240.0,1560.0
+ORD0180,2026-01-10,Hyderabad,Mobile App,Smartphone,Electronics,3,22000,0.15,Completed,56100.0,6600.0
+ORD0181,2026-02-05,Chennai,Retail,Monitor,Electronics,4,14000,0.15,Cancelled,0,0
+ORD0182,2026-03-06,Bengaluru,Retail,Keyboard,Accessories,1,1800,0,Cancelled,0,0
+ORD0183,2026-02-27,Pune,Retail,Office Chair,Furniture,4,8500,0.05,Returned,0,0
+ORD0184,2026-04-04,Chennai,Marketplace,Smartphone,Electronics,3,22000,0.1,Completed,59400.0,9900.0
+ORD0185,2026-01-20,Hyderabad,Retail,Mouse,Accessories,1,900,0,Completed,900,480
+ORD0186,2026-01-13,Mumbai,Marketplace,Monitor,Electronics,2,14000,0.15,Completed,23800.0,4200.0
+ORD0187,2026-03-27,Hyderabad,Marketplace,Smartphone,Electronics,4,22000,0.05,Returned,0,0
+ORD0188,2026-03-18,Mumbai,Mobile App,Desk,Furniture,3,12000,0,Cancelled,0,0
+ORD0189,2026-01-20,Mumbai,Marketplace,Mouse,Accessories,2,900,0,Completed,1800,960
+ORD0190,2026-01-15,Mumbai,Website,Desk,Furniture,2,12000,0.1,Cancelled,0,0
+ORD0191,2026-03-19,Chennai,Marketplace,Desk,Furniture,1,12000,0,Completed,12000,3800
+ORD0192,2026-02-14,Pune,Website,Laptop,Electronics,2,65000,0,Cancelled,0,0
+ORD0193,2026-01-19,Pune,Retail,Laptop,Electronics,1,65000,0.15,Completed,55250.0,3250.0
+ORD0194,2026-02-28,Chennai,Website,Monitor,Electronics,2,14000,0.05,Completed,26600.0,7000.0
+ORD0195,2026-04-24,Hyderabad,Website,Laptop,Electronics,2,65000,0,Cancelled,0,0
+ORD0196,2026-02-04,Pune,Retail,Mouse,Accessories,4,900,0.1,Cancelled,0,0
+ORD0197,2026-02-04,Hyderabad,Marketplace,Office Chair,Furniture,1,8500,0.05,Returned,0,0
+ORD0198,2026-03-28,Pune,Website,Mouse,Accessories,3,900,0,Completed,2700,1440
+ORD0199,2026-01-01,Chennai,Marketplace,Office Chair,Furniture,3,8500,0,Completed,25500,8400
+ORD0200,2026-02-11,Bengaluru,Mobile App,Smartphone,Electronics,1,22000,0.1,Returned,0,0
