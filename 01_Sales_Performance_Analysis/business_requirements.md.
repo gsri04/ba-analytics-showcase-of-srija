@@ -1,0 +1,52 @@
+Business Requirements Document (BRD)
+
+1. Project Overview
+
+The Sales Performance Analysis project aims to analyse business sales data and identify opportunities to improve revenue and profitability.
+
+2. Business Problem
+
+The business needs better visibility into sales performance across regions, product categories, and sales channels.
+
+3. Project Objectives
+
+- Monitor overall sales performance.
+- Identify high-performing regions.
+- Understand product category performance.
+- Evaluate sales channel effectiveness.
+- Track revenue and profit trends.
+
+4. Stakeholders
+
+- Business Manager
+- Sales Manager
+- Finance Team
+- Business Analyst
+
+5. Functional Requirements
+
+- The system should display total revenue.
+- The dashboard should show regional sales.
+- Users should be able to filter by product category.
+- Users should be able to analyse monthly trends.
+- The report should display profit and order metrics.
+
+6. Key Performance Indicators
+
+- Total Revenue
+- Total Orders
+- Total Profit
+- Average Order Value
+- Profit Margin
+
+7. Expected Outcome
+
+A clear sales performance report that helps management identify trends and make informed business decisions.
+
+8. Tools
+
+Excel, Power BI and SQL.
+
+9. Project Status
+
+Documentation in progress.
